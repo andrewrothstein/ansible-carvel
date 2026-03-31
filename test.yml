@@ -3,15 +3,15 @@
   vars:
     carvel_apps:
       - name: ytt
-        version: 0.50.0
+        version: 0.53.2
       - name: kbld
-        version: 0.38.1
+        version: 0.47.2
       - name: imgpkg
-        version: 0.39.0
+        version: 0.47.2
       - name: kapp
-        version: 0.63.2
+        version: 0.65.1
       - name: vendir
-        version: 0.38.0
+        version: 0.45.2
   roles:
     - role: '{{ playbook_dir }}'
   tasks:
