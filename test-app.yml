@@ -1,6 +1,8 @@
 ---
-- command: /usr/local/bin/{{ carvel_app.name }} --version
+- name: Running '{{ carvel_app.name }} --version'
+  ansible.builtin.command: /usr/local/bin/{{ carvel_app.name }} --version
+  changed_when: false
   register: test_output
-- name: '{{ carvel_app.name }} --version'
-  debug:
+- name: Output of '{{ carvel_app.name }} --version'
+  ansible.builtin.debug:
     msg: '{{ test_output.stdout }}'

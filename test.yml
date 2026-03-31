@@ -1,5 +1,6 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.carvel
+  hosts: all
   vars:
     carvel_apps:
       - name: ytt
